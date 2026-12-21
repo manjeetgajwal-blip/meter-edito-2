@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Meter Reading Photo Editor</title>
+  <meta property="og:title" content="Meter Reading Photo Editor" />
+  <meta property="og:description" content="Meter photo upload karein, HPL 7-segment reading edit karein aur HD PNG download karein." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F6F8;
+      --card: #FFFFFF;
+      --primary: #2B3A4A;
+      --primary-hover: #1E2936;
+      --text: #1B2430;
+      --muted: #5E6B7A;
+      --border: #DCE2E8;
+      --accent: #16A34A;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
